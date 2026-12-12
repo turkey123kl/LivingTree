@@ -18,4 +18,4 @@ Living Tree botunu sunucunuza ekleyerek veya kullanarak aşağıdaki koşulları
 
 ## İletişim
 Sorularınız için bot geliştiricisiyle iletişime geçebilirsiniz:
-* **İletişim:** [Buraya kendi Discord kullanıcı adını veya e-postanı yaz]
+* **İletişim:** [turkey123kl , kagankerimalp@outlook.com]
